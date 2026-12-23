@@ -1,0 +1,8 @@
+/target
+/Cargo.lock
+PLAN.md
+*.profraw
+*.pdb
+latence-pilote_*.json
+latence-pilote_*.md
+latence-pilote_*.csv
